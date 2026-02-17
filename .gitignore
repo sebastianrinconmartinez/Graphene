@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Conda / installers
+Miniconda*.sh
+
+# Quantum ESPRESSO outputs
+*.out
+*.save
+pwscf.save/
+tmp/
+*.wfc*
+*.mix*
+*.hub*
+
+# Temporary & editor files
+*~
+*.tmp
+~$*.docx
+
+# OS junk
+.DS_Store

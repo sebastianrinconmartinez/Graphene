@@ -1,0 +1,19 @@
+&control
+  calculation = 'scf'
+  pseudo_dir = './pseudo/'
+  outdir = './tmp/'
+/
+&system
+  ibrav = 1
+  celldm(1) = 5.0
+  nat = 1
+  ntyp = 1
+  ecutwfc = 20
+/
+&electrons
+/
+ATOMIC_SPECIES
+ C 12.0107 C.pbe-n-kjpaw_psl.1.0.0.UPF
+ATOMIC_POSITIONS angstrom
+ C 0.0 0.0 0.0
+K_POINTS gamma
